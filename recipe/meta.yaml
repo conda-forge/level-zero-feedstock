@@ -1,4 +1,4 @@
-{% set version = "1.36.0" %}
+{% set version = "1.37.0" %}
 {% set so_version1 = ".".join(version.split('.')[:1]) %}
 
 package:
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/oneapi-src/level-zero/archive/refs/tags/v{{ version }}.tar.gz
-    sha256: 4f53722ff0d674613bba10f72ac16cce647582e09eede9d3b16bfb49acec9d94
+    sha256: 884745e1510e645532746142e6fdcd3cc4b013a23e3fe1bd3c60f7b6d98a40a6
     folder: level-zero
 
 build:
